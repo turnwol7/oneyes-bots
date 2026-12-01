@@ -7,17 +7,17 @@
     "closingDate": "Nov 23, 2026"
   },
   {
-    "title": "Manager, Strategic Sourcing and Vendor ManagementManager, Strategic Sourcing and Vendor Management",
-    "link": "https://jobs.novascotia.ca/job/HALIFAX-Manager%2C-Strategic-Sourcing-and-Vendor-Management-NS-B3K-2A6/608384817/",
-    "department": "Cyber Security & Digital Solutions",
-    "location": "HALIFAX, NS, CA, B3K 2A6",
-    "closingDate": "Nov 25, 2026"
-  },
-  {
     "title": "Technical Specialist / Technical Architect (Computer Services Off 4)Technical Specialist / Technical Architect (Computer Services Off 4)",
     "link": "https://jobs.novascotia.ca/job/HALIFAX-Technical-Specialist-Technical-Architect-%28Computer-Services-Off-4%29-NS-B3J-1M7/608384217/",
     "department": "Cyber Security & Digital Solutions",
     "location": "HALIFAX, NS, CA, B3J 1M7",
+    "closingDate": "Nov 25, 2026"
+  },
+  {
+    "title": "Manager, Strategic Sourcing and Vendor ManagementManager, Strategic Sourcing and Vendor Management",
+    "link": "https://jobs.novascotia.ca/job/HALIFAX-Manager%2C-Strategic-Sourcing-and-Vendor-Management-NS-B3K-2A6/608384817/",
+    "department": "Cyber Security & Digital Solutions",
+    "location": "HALIFAX, NS, CA, B3K 2A6",
     "closingDate": "Nov 25, 2026"
   },
   {
@@ -26,5 +26,12 @@
     "department": "Cyber Security & Digital Solutions",
     "location": "HALIFAX, NS, CA, B3K 2A6",
     "closingDate": "Nov 27, 2026"
+  },
+  {
+    "title": "Senior Software Engineer (Computer Services Officer 4)Senior Software Engineer (Computer Services Officer 4)",
+    "link": "https://jobs.novascotia.ca/job/HALIFAX-Senior-Software-Engineer-%28Computer-Services-Officer-4%29-NS-B3J-1M7/608514217/",
+    "department": "Cyber Security & Digital Solutions",
+    "location": "HALIFAX, NS, CA, B3J 1M7",
+    "closingDate": "Nov 30, 2026"
   }
 ]
