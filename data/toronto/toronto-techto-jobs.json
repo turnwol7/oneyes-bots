@@ -1,14 +1,5 @@
 [
   {
-    "title": "Dynamics 365 CRM Developer / Technical Architect",
-    "link": "https://jobs.techto.org/jobs/525456949-dynamics-365-crm-developer-technical-architect",
-    "company": "GuruLink",
-    "jobType": "Contract",
-    "location": "",
-    "postedDate": "4m ago",
-    "tags": "Product & Engineering"
-  },
-  {
     "title": "Senior Backend Engineer (Distributed Systems)",
     "link": "https://jobs.techto.org/jobs/552852464-senior-backend-engineer-distributed-systems",
     "company": "GuruLink",
@@ -60,15 +51,6 @@
     "jobType": "Full-time",
     "location": "",
     "postedDate": "3m ago",
-    "tags": "Product & Engineering"
-  },
-  {
-    "title": "Forward Deploy Engineer - Capital",
-    "link": "https://jobs.techto.org/jobs/683368139-forward-deploy-engineer-capital",
-    "company": "SuiteSpot",
-    "jobType": "Full-time",
-    "location": "",
-    "postedDate": "2m ago",
     "tags": "Product & Engineering"
   },
   {
@@ -212,7 +194,7 @@
     "company": "Waabi",
     "jobType": "Full-time",
     "location": "",
-    "postedDate": "1w ago",
+    "postedDate": "2w ago",
     "tags": "Product & Engineering, TechTO Rocketships"
   },
   {
@@ -248,7 +230,7 @@
     "company": "Thri5 Inc.",
     "jobType": "Full-time",
     "location": "",
-    "postedDate": "4d ago",
+    "postedDate": "6d ago",
     "tags": "Product & Engineering, AI, software development, full-stack, engineering, TechTO Rocketships"
   },
   {
@@ -257,7 +239,7 @@
     "company": "GuruLink",
     "jobType": "Full-time",
     "location": "Remote (Toronto, Ontario, Canada)",
-    "postedDate": "2d ago",
+    "postedDate": "4d ago",
     "tags": "Product & Engineering"
   },
   {
@@ -266,7 +248,25 @@
     "company": "Borrowell",
     "jobType": "Full-time",
     "location": "Remote (Toronto, Ontario, Canada)",
-    "postedDate": "1d ago",
+    "postedDate": "3d ago",
     "tags": "Product & Engineering"
+  },
+  {
+    "title": "Product Designer",
+    "link": "https://jobs.techto.org/jobs/854257320-product-designer",
+    "company": "Common Wealth",
+    "jobType": "Full-time",
+    "location": "",
+    "postedDate": "10h ago",
+    "tags": "Product & Engineering, product design"
+  },
+  {
+    "title": "Lead Product Manager, Autonomy Capabilities",
+    "link": "https://jobs.techto.org/jobs/854961527-lead-product-manager-autonomy-capabilities",
+    "company": "Waabi",
+    "jobType": "Full-time",
+    "location": "",
+    "postedDate": "1h ago",
+    "tags": "Product & Engineering, TechTO Rocketships"
   }
 ]
