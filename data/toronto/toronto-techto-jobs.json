@@ -1,14 +1,5 @@
 [
   {
-    "title": "Sr. IVR Developer",
-    "link": "https://jobs.techto.org/jobs/563540362-sr-ivr-developer",
-    "company": "GuruLink",
-    "jobType": "Full-time",
-    "location": "",
-    "postedDate": "4m ago",
-    "tags": "Product & Engineering"
-  },
-  {
     "title": "Staff Engineer - (Forward Deployed)",
     "link": "https://jobs.techto.org/jobs/600619403-staff-engineer-forward-deployed",
     "company": "GuruLink",
@@ -257,7 +248,7 @@
     "company": "Clutch Technologies Inc.",
     "jobType": "",
     "location": "",
-    "postedDate": "2d ago",
+    "postedDate": "3d ago",
     "tags": "Product & Engineering, TechTO Rocketships"
   },
   {
@@ -268,5 +259,14 @@
     "location": "Remote (Toronto, Ontario, Canada)",
     "postedDate": "1d ago",
     "tags": "Product & Engineering, TechTO Rocketships"
+  },
+  {
+    "title": "Founding Engineer (Full Stack)",
+    "link": "https://jobs.techto.org/jobs/866463946-founding-engineer-full-stack",
+    "company": "Field24",
+    "jobType": "Full-time",
+    "location": "",
+    "postedDate": "9h ago",
+    "tags": "Product & Engineering, full-stack, ai engineering, software engineering, AI agents and platform engineering, Founding Engineer"
   }
 ]
