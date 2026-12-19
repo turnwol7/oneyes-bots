@@ -1,14 +1,5 @@
 [
   {
-    "title": "Senior Agentic Engineer, TypeScript",
-    "link": "https://jobs.techto.org/jobs/650413603-senior-agentic-engineer-typescript",
-    "company": "GuruLink",
-    "jobType": "Full-time",
-    "location": "",
-    "postedDate": "3m ago",
-    "tags": "Product & Engineering"
-  },
-  {
     "title": "Software Engineer",
     "link": "https://jobs.techto.org/jobs/684777651-software-engineer",
     "company": "GuruLink",
@@ -23,7 +14,7 @@
     "company": "GuruLink",
     "jobType": "Full-time",
     "location": "",
-    "postedDate": "2m ago",
+    "postedDate": "3m ago",
     "tags": "Product & Engineering"
   },
   {
@@ -113,7 +104,7 @@
     "company": "WorkWhile",
     "jobType": "Full-time",
     "location": "",
-    "postedDate": "3w ago",
+    "postedDate": "4w ago",
     "tags": "Product & Engineering, Startup, software development, SaaS, engineering, software engineering"
   },
   {
@@ -122,7 +113,7 @@
     "company": "WorkWhile",
     "jobType": "Full-time",
     "location": "",
-    "postedDate": "3w ago",
+    "postedDate": "4w ago",
     "tags": "Product & Engineering, Startup, software development, React, python, SaaS, engineering, React Native, software engineering"
   },
   {
@@ -158,7 +149,7 @@
     "company": "Cohere",
     "jobType": "Full-time",
     "location": "Remote (Toronto, Ontario, Canada)",
-    "postedDate": "2w ago",
+    "postedDate": "3w ago",
     "tags": "Product & Engineering, TechTO Rocketships"
   },
   {
@@ -176,7 +167,7 @@
     "company": "GuruLink",
     "jobType": "Full-time",
     "location": "Remote (Toronto, Ontario, Canada)",
-    "postedDate": "1w ago",
+    "postedDate": "2w ago",
     "tags": "Product & Engineering"
   },
   {
@@ -185,7 +176,7 @@
     "company": "Borrowell",
     "jobType": "Full-time",
     "location": "Remote (Toronto, Ontario, Canada)",
-    "postedDate": "1w ago",
+    "postedDate": "2w ago",
     "tags": "Product & Engineering"
   },
   {
@@ -239,7 +230,7 @@
     "company": "Cohere",
     "jobType": "Full-time",
     "location": "Remote (Toronto, Ontario, Canada)",
-    "postedDate": "6d ago",
+    "postedDate": "1w ago",
     "tags": "Product & Engineering, TechTO Rocketships"
   },
   {
@@ -248,7 +239,7 @@
     "company": "Field24",
     "jobType": "Full-time",
     "location": "",
-    "postedDate": "4d ago",
+    "postedDate": "6d ago",
     "tags": "Product & Engineering, full-stack, ai engineering, software engineering, AI agents and platform engineering, Founding Engineer"
   },
   {
@@ -257,7 +248,7 @@
     "company": "Cohere",
     "jobType": "Full-time",
     "location": "Remote (Toronto, Ontario, Canada)",
-    "postedDate": "2d ago",
+    "postedDate": "4d ago",
     "tags": "Product & Engineering, TechTO Rocketships"
   },
   {
@@ -266,7 +257,16 @@
     "company": "Clutch Technologies Inc.",
     "jobType": "",
     "location": "",
-    "postedDate": "12h ago",
+    "postedDate": "1d ago",
+    "tags": "Product & Engineering, TechTO Rocketships"
+  },
+  {
+    "title": "Engineering Manager, Agentic Platform",
+    "link": "https://jobs.techto.org/jobs/884312705-engineering-manager-agentic-platform",
+    "company": "Cohere",
+    "jobType": "Full-time",
+    "location": "Remote (Toronto, Ontario, Canada)",
+    "postedDate": "1d ago",
     "tags": "Product & Engineering, TechTO Rocketships"
   }
 ]
